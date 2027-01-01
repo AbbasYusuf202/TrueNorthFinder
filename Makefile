@@ -1,9 +1,10 @@
+.PHONY: all clean flash
 
-TARGET = firmware
+TARGET = truenorthfinder
 
-CC = /mnt/storage/Documents/workspace/qiblafinder/Step1/toolchain/bin/arm-none-eabi-gcc
-OBJCOPY = /mnt/storage/Documents/workspace/qiblafinder/Step1/toolchain/bin/arm-none-eabi-objcopy
-SIZE = /mnt/storage/Documents/workspace/qiblafinder/Step1/toolchain/bin/arm-none-eabi-size
+CC = toolchain/bin/arm-none-eabi-gcc
+OBJCOPY = toolchain/bin/arm-none-eabi-objcopy
+SIZE = toolchain/bin/arm-none-eabi-size
 LIBM = -lm
 
 OPENOCD = /usr/bin/openocd
@@ -47,4 +48,4 @@ flash: $(TARGET).elf
 clean:
 	rm -f $(OBJECTS) *.elf *.bin *.map
 
-.PHONY: all clean flash
+

@@ -1,5 +1,6 @@
 ## step 1:
 
+<<<<<<< Updated upstream
 - Use the dev kit inbuilt LSM303AGR and 4 LEDS to point to North, south, east and west.
 
 ## step 2:
@@ -17,3 +18,7 @@
 The devkit is the MB1115D 32F411EDISCOVERY board
 
 The steps will be described in more detail in the readme for each step.
+=======
+This is a device that finds true north using a magnetometer and a fixed magnetic declination value. The device will also have tilt compensation. The device used will be an
+stm32f411 discovery kit.
+>>>>>>> Stashed changes
